@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Support Portal - Help Center</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body data-theme="light">
+    <div class="flex flex-col min-h-screen">
+      <!-- HEADER -->
+      <header class="header">
+        <div class="container header-content">
+          <div class="flex items-center gap-4">
+            <div class="icon-primary text-2xl">
+              <span class="material-symbols-outlined text-3xl">
+                support_agent
+              </span>
+            </div>
+            <h1 class="logo-text">Support Portal</h1>
+          </div>
+
+          <nav class="nav-links">
+           <a class="nav-link" href="#main-content">Home</a>
+            <a class="nav-link" href="#categorie" >My Tickets</a>
+            <a class="nav-link" href="#contact-us-cta">Help Center</a>
+          </nav>
+
+          <div class="flex items-center justify-end gap-4">
+            <button id="theme-toggle" class="icon-secondary">
+              <span class="material-symbols-outlined">dark_mode</span>
+            </button>
+
+            <a class="btn-primary" href="form.html">
+              <span class="truncate">Submit a Ticket</span>
+            </a>
+
+            <div
+              class="avatar"
+              style="
+                background-image: url('FORMAL\ ATTIRE.png');
+              "
+            ></div>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN CONTENT -->
+      <main class="flex flex-1 justify-center py-5" id="main-content">
+        <div class="flex flex-col gap-10" style="max-width: 960px; width: 100%">
+          <!-- HERO SECTION -->
+          <section class="hero-section">
+            <div class="flex flex-col gap-3">
+              <h2 class="hero-title">How can we help?</h2>
+              <p class="hero-subtitle">
+                Search our knowledge base for articles, guides, and answers to
+                your questions.
+              </p>
+            </div>
+
+            <div class="search-container">
+              <div class="search-wrapper">
+                <div class="search-icon">
+                  <span class="material-symbols-outlined">search</span>
+                </div>
+                <input
+                  class="search-input"
+                  placeholder="Search for articles..."
+                  type="text"
+                />
+              </div>
+            </div>
+          </section>
+
+          <!-- CATEGORIES -->
+          <section class="grid-3-cols" id="categories-section">
+            <a href="#" class="category-card">
+              <div class="category-icon">
+                <span class="material-symbols-outlined">rocket_launch</span>
+              </div>
+              <h3 class="category-title">Getting Started</h3>
+              <p class="category-description">
+                Learn the basics and get set up
+              </p>
+            </a>
+
+            <a href="#" class="category-card">
+              <div class="category-icon">
+                <span class="material-symbols-outlined">manage_accounts</span>
+              </div>
+              <h3 class="category-title">Account Management</h3>
+              <p class="category-description">
+                Manage your profile and settings
+              </p>
+            </a>
+
+            <a href="#" class="category-card">
+              <div class="category-icon">
+                <span class="material-symbols-outlined">receipt_long</span>
+              </div>
+              <h3 class="category-title">Billing & Subscriptions</h3>
+              <p class="category-description">
+                Handle your payment details
+              </p>
+            </a>
+
+            <a href="#" class="category-card">
+              <div class="category-icon">
+                <span class="material-symbols-outlined">build</span>
+              </div>
+              <h3 class="category-title">Troubleshooting</h3>
+              <p class="category-description">Solve common issues</p>
+            </a>
+
+            <a href="#" class="category-card">
+              <div class="category-icon">
+                <span class="material-symbols-outlined">extension</span>
+              </div>
+              <h3 class="category-title">Product Features</h3>
+              <p class="category-description">
+                Explore new functionalities
+              </p>
+            </a>
+
+            <a href="#" class="category-card">
+              <div class="category-icon">
+                <span class="material-symbols-outlined">quiz</span>
+              </div>
+              <h3 class="category-title">FAQs</h3>
+              <p class="category-description">
+                Find answers to common questions
+              </p>
+            </a>
+          </section>
+
+          <!-- POPULAR ARTICLES -->
+          <section class="flex flex-col gap-4">
+            <h2 class="article-title">Popular Articles</h2>
+
+            <div class="article-list">
+              <a class="article-list-item" href="#">
+                <span>How to reset your password</span>
+                <span class="material-symbols-outlined">chevron_right</span>
+              </a>
+
+              <a class="article-list-item" href="#">
+                <span>Understanding your first invoice</span>
+                <span class="material-symbols-outlined">chevron_right</span>
+              </a>
+
+              <a class="article-list-item" href="#">
+                <span>How to update your profile information</span>
+                <span class="material-symbols-outlined">chevron_right</span>
+              </a>
+
+              <a class="article-list-item" href="#">
+                <span>Can I change my subscription plan?</span>
+                <span class="material-symbols-outlined">chevron_right</span>
+              </a>
+            </div>
+          </section>
+
+          <!-- CALL TO ACTION -->
+          <section class="hero-section text-center py-10" id="contact-us-cta"> 
+            <h3 class="article-title">Can't find what you're looking for?</h3>
+            <p class="hero-subtitle" style="max-width: 480px">
+              Our support team is here to help. Submit a ticket and we'll get
+              back to you as soon as possible.
+            </p>
+
+            <a class="btn-primary" href="form.html">Submit a Ticket</a>
+          </section>
+        </div>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="container footer-content">
+          <p class="footer-text">
+            © 2024 Support Portal. All rights reserved.
+          </p>
+
+          <div class="flex items-center gap-6">
+            <a class="footer-link" href="#">Terms of Service</a>
+            <a class="footer-link" href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document
+        .getElementById("theme-toggle")
+        .addEventListener("click", function () {
+          const body = document.body;
+          const newTheme =
+            body.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          body.setAttribute("data-theme", newTheme);
+
+          this.querySelector("span").textContent =
+            newTheme === "dark" ? "light_mode" : "dark_mode";
+        });
+    </script>
+  </body>
+</html>

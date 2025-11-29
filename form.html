@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Submit a Support Request</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body data-theme="light" class="form-page">
+    <div class="form-wrapper">
+      <div class="text-center mb-8">
+        <span class="material-icons-outlined form-title-icon">
+          support_agent
+        </span>
+
+        <h1 class="form-title">Submit a Support Request</h1>
+        <p class="form-subtitle">
+          We're here to help. Fill out the form below and we'll get back to you
+          as soon as possible.
+        </p>
+      </div>
+
+      <div class="form-surface">
+        <form action="#" method="POST">
+          <div class="form-field-group">
+            <label class="form-label" for="full-name">Full Name</label>
+            <div class="form-input-wrapper">
+                <input
+                  class="form-input"
+                  id="full-name"
+                  type="text"
+                  placeholder="John Doe"
+                  autocomplete="name"
+                />
+            </div>
+          </div>
+
+          <div class="form-field-group">
+            <label class="form-label" for="email">Email</label>
+            <div class="form-input-wrapper">
+                <input
+                  class="form-input"
+                  id="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                />
+            </div>
+          </div>
+
+          <div class="form-field-group">
+            <label class="form-label" for="phone">Phone</label>
+            <div class="form-input-wrapper">
+                <input
+                  class="form-input"
+                  id="phone"
+                  type="tel"
+                  placeholder="(123) 456-7890"
+                  autocomplete="tel"
+                />
+            </div>
+          </div>
+
+          <div class="form-field-group">
+            <label class="form-label" for="priority">Priority</label>
+            <div class="form-input-wrapper">
+                <select class="form-select" id="priority">
+                  <option>Low</option>
+                  <option selected>Medium</option>
+                  <option>High</option>
+                  <option>Urgent</option>
+                </select>
+            </div>
+          </div>
+
+          <div class="form-field-group">
+            <label class="form-label" for="description">Description</label>
+            <div class="form-input-wrapper">
+                <textarea
+                  class="form-textarea"
+                  id="description"
+                  rows="4"
+                  placeholder="Please describe your issue in detail..."
+                ></textarea>
+            </div>
+          </div>
+
+          <a href="index.html" class="submit-button">
+            <span class="material-icons-outlined">send</span> Submit
+          </a>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
